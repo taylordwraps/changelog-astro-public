@@ -17,11 +17,12 @@ Run from a terminal whose working folder is this repository's clone:
 # 1. Create the twin, public from the moment it exists, and push main
 ! gh repo create taylordwraps/changelog-astro-public --public --source=. --remote=origin --push
 
-# 2. Its description and topics
-! gh repo edit taylordwraps/changelog-astro-public --description "📜 The Taylor'd Wraps AstroLog: everything done to the shop's home on GitHub, in plain words. Built pages only, copied by a machine; nobody edits it by hand. 🚐" --add-topic astrolog,changelog,astro,github-pages,public-twin --homepage https://taylordwraps.github.io/changelog-astro-public/
-
-# 3. Merge commits only (from a clone of drasticstatic/my-template)
+# 2. Merge commits only, at once: GitHub starts every new repository with squash and rebase allowed
+#    (run this one line from a clone of drasticstatic/my-template, where the script lives)
 ! sh scripts/set-merge-methods.sh --fix taylordwraps/changelog-astro-public
+
+# 3. Its description and topics
+! gh repo edit taylordwraps/changelog-astro-public --description "📜 The Taylor'd Wraps AstroLog: everything done to the shop's home on GitHub, in plain words. Built pages only, copied by a machine; nobody edits it by hand. 🚐" --add-topic astrolog,changelog,astro,github-pages,public-twin --homepage https://taylordwraps.github.io/changelog-astro-public/
 
 # 4. Private vulnerability reporting
 ! gh api -X PUT repos/taylordwraps/changelog-astro-public/private-vulnerability-reporting --silent
