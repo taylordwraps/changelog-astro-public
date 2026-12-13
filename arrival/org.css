@@ -1,0 +1,173 @@
+/* The look of the Taylor'd Wraps AstroLog for the arrival kit: the shop's front door on GitHub Pages
+   (taylordwraps.github.io, site.css), carried over value for value. A blush ground and a deep berry
+   ink by day; a night ground and soft white by night; the shop's magenta, with grape and teal beside
+   it; and the four inks of a print shop (cyan, magenta, yellow, black) as a thin strip under the bar.
+   The tone family is the organisation's row in the lab's register (magenta: ec4899, 9d174d, be185d,
+   fce7f3). Load after arrival.css, before the site's own CSS.
+
+   Like the front door, these pages follow the visitor's device: light or dark, as the device is set,
+   until the visitor picks one. Modes are set on attribute selectors, so a card in the welcome guide
+   can preview a scheme by carrying data-theme itself.
+
+   Measured on the ground: body text 15.9:1 (light) and 16.8:1 (dark); second-level text 7.7:1 and
+   8.5:1; links and the main action 5.7:1 and 7.5:1. The focus ring is the front door's own, the hot
+   magenta: 3.4:1 and 5.6:1 against the ground, as a ring that is never text. */
+
+:root,
+[data-theme="light"] {
+  --background: #fff7fb; /* blush */
+  --foreground: #3b0a24; /* berry ink: 15.9:1 */
+  --heading: #3b0a24;
+  --muted: #7a3b5c; /* 7.7:1 */
+  --surface: #ffffff;
+  --surface-muted: #fdeef6;
+  --border: #f5c2dc;
+  --accent: #be185d; /* 5.7:1 */
+  --accent-strong: #9d174d;
+  --on-accent: #ffffff;
+  --primary: #ec4899;
+  --mid: #be185d;
+  --grape: #a855f7;
+  --teal: #0f766e;
+  --focus: #ec4899;
+  --arr-lift: 0 1px 2px rgba(59, 10, 36, 0.06), 0 8px 24px rgba(59, 10, 36, 0.06);
+  --scrim: rgba(255, 247, 251, 0.8);
+  --arr-backdrop: rgba(59, 10, 36, 0.4);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --background: #0a0a0e; /* night */
+    --foreground: #ececf1; /* 16.8:1 */
+    --heading: #ececf1;
+    --muted: #a9a9b8; /* 8.5:1 */
+    --surface: #15151d;
+    --surface-muted: #22202c;
+    --border: #2c2c3a;
+    --accent: #f472b6; /* 7.5:1 */
+    --accent-strong: #f9a8d4;
+    --on-accent: #1a0510;
+    --primary: #ec4899;
+    --mid: #be185d;
+    --grape: #c084fc;
+    --teal: #2dd4bf;
+    --focus: #ec4899;
+    --arr-lift: none;
+    --scrim: rgba(10, 10, 14, 0.72);
+    --arr-backdrop: rgba(5, 5, 8, 0.74);
+    color-scheme: dark;
+  }
+}
+
+[data-theme="dark"] {
+  --background: #0a0a0e;
+  --foreground: #ececf1;
+  --heading: #ececf1;
+  --muted: #a9a9b8;
+  --surface: #15151d;
+  --surface-muted: #22202c;
+  --border: #2c2c3a;
+  --accent: #f472b6;
+  --accent-strong: #f9a8d4;
+  --on-accent: #1a0510;
+  --primary: #ec4899;
+  --mid: #be185d;
+  --grape: #c084fc;
+  --teal: #2dd4bf;
+  --focus: #ec4899;
+  --arr-lift: none;
+  --scrim: rgba(10, 10, 14, 0.72);
+  --arr-backdrop: rgba(5, 5, 8, 0.74);
+  color-scheme: dark;
+}
+
+/* Shared by both schemes. The front door's two voices: a tall, heavy display face for headings and
+   Helvetica for the rest. Its display face, Anton, is named first for anyone who has it; these pages
+   carry no copy of it, so everyone else gets Saira Condensed, served from these pages (the nearest
+   tall, narrow face among this home's packages). Bold is never faked: Anton has one weight, and it is
+   heavy already. Code is set in the device's own monospace. */
+:root,
+[data-theme] {
+  --font-heading: Anton, "Saira Condensed", Impact, "Arial Narrow", sans-serif;
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --heading-settings: normal;
+  --body-leading: 1.6;
+  --perf: var(--border);
+  /* The strip on a scheme's card in the welcome guide: the ground of that scheme, with the four inks. */
+  --ink: linear-gradient(90deg, #06b6d4 0 25%, #ec4899 25% 50%, #facc15 50% 75%, #111827 75%) 0 100% / 100% 4px no-repeat, var(--surface-muted);
+}
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  font-synthesis-weight: none;
+  letter-spacing: 0.02em;
+}
+code,
+kbd,
+pre {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── shape: soft corners and pill buttons, as on the front door; a soft lift by day, none at night ── */
+:root {
+  --arr-radius: 14px;
+}
+.arr-card-ink {
+  background-size: auto;
+}
+
+/* ── a hairline where the kit draws a rule ────────────────────────────────────────────────── */
+.arr-rule {
+  height: 1px;
+  background: var(--border);
+}
+.arr-people:not(.arr-people-compact),
+.arr-latest {
+  border: 1px solid var(--border);
+  border-radius: var(--arr-radius);
+  background: var(--surface);
+  box-shadow: var(--arr-lift);
+  overflow: hidden;
+}
+.arr-people:not(.arr-people-compact) > li + li,
+.arr-latest > li + li {
+  border-top: 1px solid var(--border);
+}
+.arr-latest a:hover {
+  background: var(--surface-muted);
+}
+
+/* ── the current page in the menu: a tinted pill, as on the front door's bar ──────────────── */
+:root:not([data-contrast="more"]) .arr-nav-a[aria-current="page"],
+:root:not([data-contrast="more"]) .arr-nav-a.is-current {
+  background: var(--surface-muted);
+  color: var(--accent);
+}
+/* "You are here" on the map is ringed in the hot magenta. */
+.arr-map-card.is-here {
+  box-shadow: inset 0 0 0 2px var(--focus);
+}
+
+/* ── focus is the front door's ring, on everything the kit draws ──────────────────────────── */
+:is(.arr-chip, .arr-swatch, .arr-x, .arr-btn, .arr-link, .arr-nav-a, .arr-nav-row, .arr-foot-a, .arr-menu-news, .arr-map-card, .arr-input, .arr-strip-btn):focus-visible,
+.arr-opt:has(:focus-visible),
+.arr-switch > :focus-visible + .arr-switch-track {
+  outline-color: var(--focus);
+}
+
+/* Christopher W's tile, wherever the kit draws a person (the People section, the credit under each entry, the guide,
+   the ledger): his own GitHub profile picture, a copy kept with these pages (assets/people/christopher.jpg, 160 px,
+   the same copy his other records keep: fetched once from his GitHub profile on 12 December 2026 and made small).
+   It is here on his own word of 12 December 2026, and it is his own. Nothing is asked of another site. It is round,
+   like every tile here; the van the kit would draw for him is hidden under it. */
+arrival-avatar[name="Christopher W"],
+arrival-avatar[name="Christopher W"]:not(:defined) {
+  border-radius: 50%;
+  background: url("../assets/people/christopher.jpg") center / cover no-repeat;
+}
+arrival-avatar[name="Christopher W"] .arr-avatar-img {
+  opacity: 0;
+}

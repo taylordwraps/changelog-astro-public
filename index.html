@@ -1,35 +1,68 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taylor'd Wraps AstroLog</title>
-<meta name="description" content="Everything done to the shop's home on GitHub, in plain words. The first build is on its way.">
-<meta name="robots" content="noindex, nofollow">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<style>
-  /* The shop's front door on GitHub Pages: berry ink on blush by day, soft white on night, the shop's magenta. */
-  :root { --bg:#fff7fb; --ink:#3b0a24; --soft:#7a3b5c; --accent:#be185d; --hot:#ec4899; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0a0a0e; --ink:#ececf1; --soft:#a9a9b8; --accent:#f472b6; --hot:#ec4899; } }
-  body { margin:0; min-height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--ink); font:17px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif; }
-  main { max-width: 34rem; padding: 0 16px; }
-  svg { width: 72px; height: 72px; margin: 0 0 1rem; border-radius: 16px; }
-  h1 { font: 800 clamp(1.9rem, 6vw, 2.6rem)/1.08 Anton, Impact, "Arial Narrow", sans-serif; letter-spacing: .02em; margin: 0 0 .5rem; }
-  p { color: var(--soft); margin: 0 0 1rem; }
-  a { color: var(--accent); }
-  a:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; border-radius: 6px; }
-  .cmyk { height: 5px; width: 9rem; margin: 0 0 1.25rem; background: linear-gradient(90deg, #06b6d4 0 25%, #ec4899 25% 50%, #facc15 50% 75%, #111827 75%); }
-</style>
-</head>
-<body>
-<main>
-  <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#be185d"/><rect y="26" width="8" height="6" fill="#06b6d4"/><rect x="8" y="26" width="8" height="6" fill="#ec4899"/><rect x="16" y="26" width="8" height="6" fill="#facc15"/><rect x="24" y="26" width="8" height="6" fill="#111827"/><path d="M5 20V10.5Q5 9 6.5 9H19l5 4q3 .8 3 3V20Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 20V10.5Q5 9 6.5 9H13V20Z" fill="#fff" fill-opacity="0.35"/><circle cx="10" cy="20.5" r="2.4" fill="#be185d" stroke="#fff" stroke-width="1.6"/><circle cx="22" cy="20.5" r="2.4" fill="#be185d" stroke="#fff" stroke-width="1.6"/></svg>
-  <h1>Taylor'd Wraps AstroLog</h1>
-  <div class="cmyk" aria-hidden="true"></div>
-  <p>Everything done to the shop's home on GitHub, in plain words. The first build is on its way.</p>
-  <p>Meanwhile, the shop's front door: <a href="https://taylordwraps.github.io/">taylordwraps.github.io</a>.</p>
-  <p><small>Kept ready as a gift by <a href="https://github.com/drasticstatic">Christopher W</a> and the drasticstatic lab. Nothing here speaks for the shop, and the shop decides what stays.</small></p>
-</main>
-</body>
-</html>
+<!DOCTYPE html><html lang="en" data-arrival-site="astrolog"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Taylor&#39;d Wraps AstroLog: everything done to the shop&#39;s home, in plain words</title><meta name="description" content="A plain-words record of everything done to the shop's front door on GitHub Pages and to the shop's home on GitHub since it was set up as a gift, newest first."><!-- Search engines: the switch is INDEXABLE in src/data/site.ts. While it is false they are asked
+         not to list these pages. A shared link still shows its preview card. --><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="/changelog-astro-public/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/changelog-astro-public/assets/apple-touch-icon.png"><link rel="stylesheet" href="/changelog-astro-public/assets/phosphor/style.css"><!-- Link previews: every URL absolute, a real 1200×630 JPEG. Each changelog entry and library
+         write-up passes its own card. --><link rel="canonical" href="https://taylordwraps.github.io/changelog-astro-public"><meta property="og:site_name" content="Taylor'd Wraps AstroLog"><meta property="og:type" content="website"><meta property="og:url" content="https://taylordwraps.github.io/changelog-astro-public"><meta property="og:title" content="Taylor'd Wraps AstroLog: everything done to the shop's home, in plain words"><meta property="og:description" content="A plain-words record of everything done to the shop's front door on GitHub Pages and to the shop's home on GitHub since it was set up as a gift, newest first."><meta property="og:image" content="https://taylordwraps.github.io/changelog-astro-public/assets/og/page/porch.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Taylor'd Wraps AstroLog: everything done to the shop's home, in plain words, beside a work van drawn half wrapped in magenta, over the four inks of a print shop."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Taylor'd Wraps AstroLog: everything done to the shop's home, in plain words"><meta name="twitter:description" content="A plain-words record of everything done to the shop's front door on GitHub Pages and to the shop's home on GitHub since it was set up as a gift, newest first."><meta name="twitter:image" content="https://taylordwraps.github.io/changelog-astro-public/assets/og/page/porch.jpg"><meta name="twitter:image:alt" content="Taylor'd Wraps AstroLog: everything done to the shop's home, in plain words, beside a work van drawn half wrapped in magenta, over the four inks of a print shop."><!-- The arrival kit: the two schemes, motion and contrast (applied before first paint), the
+         welcome guide, "/" search and the avatars. Load order matters: kit CSS, this home's org.css,
+         then ours (imported above, so Astro injects it after these links). --><link rel="stylesheet" href="/changelog-astro-public/arrival/arrival.css"><link rel="stylesheet" href="/changelog-astro-public/arrival/org.css"><script src="/changelog-astro-public/arrival/org.js"></script><script src="/changelog-astro-public/arrival/arrival.js"></script><link rel="stylesheet" href="/changelog-astro-public/assets/astro/Base.BaTTA2Ed.css"><style>.porch[data-astro-cid-lcdefpme]{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 3.5rem}.hint[data-astro-cid-lcdefpme]{text-align:center;text-wrap:balance;margin:1.75rem auto 0}.hint[data-astro-cid-lcdefpme] a[data-astro-cid-lcdefpme]{color:var(--accent)}.porch-h[data-astro-cid-lcdefpme]{margin:2.5rem 0 .75rem;font-size:1.4rem;line-height:1.25}.porch-more[data-astro-cid-lcdefpme]{flex-wrap:wrap;gap:.4rem 1.2rem;margin:.9rem 0 0;font-size:.93rem;display:flex}.porch-more[data-astro-cid-lcdefpme] a[data-astro-cid-lcdefpme]{align-items:center;gap:.35rem;display:inline-flex}.porch-intro[data-astro-cid-lcdefpme]{color:var(--muted);margin:-.25rem 0 .9rem}.people[data-astro-cid-lcdefpme] .kept[data-astro-cid-lcdefpme]+li[data-astro-cid-lcdefpme],.people[data-astro-cid-lcdefpme] li[data-astro-cid-lcdefpme]+.kept[data-astro-cid-lcdefpme]{border-top-style:dashed}.people[data-astro-cid-lcdefpme] .kept[data-astro-cid-lcdefpme] .arr-person-name[data-astro-cid-lcdefpme]{color:var(--muted)}.readme[data-astro-cid-lcdefpme] h1{letter-spacing:-.015em;text-align:center;text-wrap:balance;margin:.5rem 0 1rem;font-size:clamp(2rem,5.5vw,2.6rem);line-height:1.12}.readme[data-astro-cid-lcdefpme] h1+blockquote{text-align:center;border:none;max-width:34rem;margin:0 auto 1.25rem;padding:0;font-size:1.1rem}.readme[data-astro-cid-lcdefpme] p:has(>a>img){text-align:center}.readme[data-astro-cid-lcdefpme] img{max-width:100%}
+</style></head><body><a class="skip" href="#main">Skip to content</a><!-- One row at every width: the brand, the kit's navbar (from org.js: it folds into "More", then a
+         Menu button below 1100px, rather than wrapping) and the kit's tools. --><header class="site-header"><a href="/changelog-astro-public/" class="brand" aria-label="Taylor'd Wraps AstroLog, porch"><!-- This record's small mark: a work van, side on, its back half wrapped in the shop's magenta. --><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 22V10.5Q3 8.5 5 8.5H14V22Z" fill="var(--primary)"></path><path d="M3 22V10.5Q3 8.5 5 8.5H19.5l6 4.5q3.5 1 3.5 3.5V22Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path><circle cx="9" cy="22.5" r="2.8" fill="var(--background)" stroke="currentColor" stroke-width="1.8"></circle><circle cx="23" cy="22.5" r="2.8" fill="var(--background)" stroke="currentColor" stroke-width="1.8"></circle></svg><span class="brand-title arr-brand-text"><span translate="no">Taylor&#39;d Wraps</span><span class="brand-log"> AstroLog</span></span></a><arrival-nav current="porch"></arrival-nav><arrival-controls></arrival-controls></header><!-- The four inks of a print shop, as on the front door: cyan, magenta, yellow, black. --><div class="cmyk" aria-hidden="true"></div><p class="gift-line"><i class="ph ph-gift" aria-hidden="true"></i> Kept ready as a gift by Christopher W and the drasticstatic lab. Nothing here speaks for the shop, and the shop decides what stays.</p><main id="main"><section class="porch" data-astro-cid-lcdefpme><div class="prose readme" data-astro-cid-lcdefpme><h1 id="taylord-wraps-astrolog">Taylor’d Wraps AstroLog</h1>
+<blockquote>
+<p>Everything done to the shop’s home on GitHub, in plain words, newest first. Kept ready as a gift by
+Christopher W and the drasticstatic lab. Nothing here speaks for the shop, and the shop decides what stays.</p>
+</blockquote>
+<p><strong>You are here:</strong> Taylor’d Wraps › <code>changelog-astro</code> (private source) · its built pages go to a public twin,
+<a href="https://github.com/taylordwraps/changelog-astro-public"><code>changelog-astro-public</code></a>, read at
+<a href="https://taylordwraps.github.io/changelog-astro-public/">taylordwraps.github.io/changelog-astro-public</a>.</p>
+<p><strong><i class="ph ph-door-open"></i> <a href="https://taylordwraps.github.io/changelog-astro-public/">The porch</a></strong> ·
+<a href="https://taylordwraps.github.io/"><i class="ph ph-van"></i> The front door</a> ·
+<a href="https://taylordwraps.github.io/changelog-astro-public/changelog"><i class="ph ph-clock-counter-clockwise"></i> Changelog</a> ·
+<a href="https://taylordwraps.github.io/changelog-astro-public/library"><i class="ph ph-books"></i> Library</a> ·
+<a href="https://taylordwraps.github.io/changelog-astro-public/ledger"><i class="ph ph-scroll"></i> Ledger</a> ·
+<a href="https://taylordwraps.github.io/changelog-astro-public/map"><i class="ph ph-map-trifold"></i> Map</a> ·
+<a href="https://github.com/taylordwraps"><i class="ph ph-github-logo"></i> Taylor’d Wraps on GitHub</a></p>
+<hr>
+<h2 id="what-this-is">What this is</h2>
+<p>Taylor’d Wraps does vinyl wraps, fleet graphics, colour changes and brand identity out of Warminster, PA. The shop’s
+home on GitHub, <a href="https://github.com/taylordwraps">github.com/taylordwraps</a>, was set up by Christopher W
+(<a href="https://github.com/drasticstatic">@drasticstatic</a>) and the drasticstatic lab as a gift, and is kept ready for the
+shop: a front door on GitHub Pages, <a href="https://taylordwraps.github.io/">taylordwraps.github.io</a>, and a few quiet rooms
+around it. The shop’s own site and store stay where they are, at <a href="https://taylordwraps.com">taylordwraps.com</a>.</p>
+<p>This AstroLog is the record of everything done to that home. Each entry is one change, or one day’s changes: what
+changed, why, and where to see it. It is written for the shop to read, in plain words, with no jargon left
+unexplained. Nothing here asks anything of the shop. If the shop would like anything changed or taken down, it is.</p>
+<p>These pages are published. Search engines are asked not to list them. That changes only on the shop’s word.</p>
+<h2 id="whats-here">What’s here</h2>
+<ul>
+<li><strong>Changelog:</strong> one entry per change, newest first. Each opens with a one-line summary, with the full story folded
+underneath.</li>
+<li><strong>Library:</strong> longer write-ups on how these pages work.</li>
+<li><strong>Ledger:</strong> every public change to the code of the shop’s home on GitHub, one line each, refreshed every day.</li>
+<li><strong>Roadmap</strong> and <strong>Sustainability:</strong> what is kept for the shop (the shop’s call), and what keeps these pages running.</li>
+</ul>
+<h2 id="adding-an-entry">Adding an entry</h2>
+<p>For whoever keeps this record. A new file in <code>changelog/</code>, named <code>YYYY-MM-DD-short-slug.md</code>:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="yaml"><code><span class="line"><span style="color:#B392F0">---</span></span>
+<span class="line"><span style="color:#85E89D">title</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Plain-words title"</span></span>
+<span class="line"><span style="color:#85E89D">date</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"YYYY-MM-DD"</span></span>
+<span class="line"><span style="color:#85E89D">priority</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"P2-medium"</span><span style="color:#6A737D"> # P1-high, P2-medium (the default) or P3-low</span></span>
+<span class="line"><span style="color:#85E89D">repo</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"github"</span><span style="color:#6A737D"> # site (the front door, taylordwraps.github.io) or github (the shop's home on GitHub)</span></span>
+<span class="line"><span style="color:#85E89D">who</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Christopher W, with Alfred (Claude Code)"</span><span style="color:#6A737D"> # see PEOPLE in astro/src/data/site.ts</span></span>
+<span class="line"><span style="color:#B392F0">---</span></span></code></pre>
+<p>Open with a one-line TL;DR, then the full story inside a <code>&lt;details&gt;</code> block: what changed, why, and where to see it.
+Only what the commits say happened. No price, no customer’s name and no claim about the shop that the shop has not
+published itself. Drafts wait in <code>changelog/drafts/</code>, which is never built; move a finished one up into <code>changelog/</code>
+with <code>git mv</code>.</p>
+<h2 id="local-development">Local development</h2>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="sh"><code><span class="line"><span style="color:#B392F0">sh</span><span style="color:#9ECBFF"> scripts/install-hooks.sh</span><span style="color:#6A737D">   # once per clone</span></span>
+<span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> astro</span></span>
+<span class="line"><span style="color:#B392F0">npm</span><span style="color:#9ECBFF"> ci</span></span>
+<span class="line"><span style="color:#E1E4E8">LEDGER_OFFLINE</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">1</span><span style="color:#B392F0"> npm</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> dev</span></span></code></pre>
+<p>Only the built pages leave this repository: <code>.github/workflows/sync-public.yml</code> builds the site, runs the public-lane
+tripwire on what was built, and copies it to the public twin. <code>PUBLIC-ALLOWLIST.txt</code> lists that one path.</p>
+<h2 id="licence">Licence</h2>
+<ul>
+<li><strong>Code:</strong> MIT, see <a href="LICENSE"><code>LICENSE</code></a></li>
+<li><strong>Words</strong> (entries, write-ups, READMEs): CC BY-SA 4.0, see <a href="LICENSE-CONTENT"><code>LICENSE-CONTENT</code></a></li>
+<li><strong>The Taylor’d Wraps name, logo and taglines:</strong> the shop’s own, covered by neither licence, see
+<a href="https://github.com/taylordwraps/.github/blob/main/TRADEMARKS.md">the home’s trademarks page</a></li>
+</ul>
+</div><p class="hint arr-hint" data-astro-cid-lcdefpme>Press <kbd data-astro-cid-lcdefpme>/</kbd> to search every entry, write-up and page. New here? <a href="#welcome" data-arrival-open="guide" data-astro-cid-lcdefpme>Take the welcome tour</a>.</p><h2 class="porch-h" data-astro-cid-lcdefpme>What's changed lately</h2><arrival-latest limit="5" data-astro-cid-lcdefpme="true"></arrival-latest><p class="porch-more" data-astro-cid-lcdefpme><a href="/changelog-astro-public/changelog" data-astro-cid-lcdefpme><i class="ph ph-clock-counter-clockwise" aria-hidden="true" data-astro-cid-lcdefpme></i>Every entry</a><a href="/changelog-astro-public/ledger" data-astro-cid-lcdefpme><i class="ph ph-scroll" aria-hidden="true" data-astro-cid-lcdefpme></i>The ledger: every public change, in plain words</a></p><h2 class="porch-h" id="people" data-astro-cid-lcdefpme>People</h2><p class="porch-intro" data-astro-cid-lcdefpme>Whose home this is, and who has made changes to it. So far that is Christopher W, with Alfred (Claude Code), an AI helper. When anyone the shop invites makes a change, they are credited here the way they choose. The last places are kept for whoever helps next.</p><ul class="arr-people people" data-astro-cid-lcdefpme><li class="kept" data-astro-cid-lcdefpme><arrival-avatar name="Taylor'd Wraps" size="48" style="--arr-avatar:48px" data-astro-cid-lcdefpme="true"></arrival-avatar><span class="arr-person" data-astro-cid-lcdefpme><span class="arr-person-name" data-astro-cid-lcdefpme>Taylor&#39;d Wraps</span><span class="arr-person-role" data-astro-cid-lcdefpme>Kept for the shop.</span></span></li><li data-astro-cid-lcdefpme><arrival-avatar name="Christopher W" size="48" style="--arr-avatar:48px" data-astro-cid-lcdefpme="true"></arrival-avatar><span class="arr-person" data-astro-cid-lcdefpme><span class="arr-person-name" data-astro-cid-lcdefpme>Christopher W</span><span class="arr-person-role" data-astro-cid-lcdefpme>Kept this home ready as a gift and looks after it, with Alfred (Claude Code), an AI helper. The shop decides what stays.</span></span><span class="arr-person-count" data-astro-cid-lcdefpme>3 entries</span></li><li class="kept" data-astro-cid-lcdefpme><arrival-avatar name="Kept for whoever helps next" size="48" style="--arr-avatar:48px" data-astro-cid-lcdefpme="true"></arrival-avatar><span class="arr-person" data-astro-cid-lcdefpme><span class="arr-person-name" data-astro-cid-lcdefpme>Kept for whoever helps next</span><span class="arr-person-role" data-astro-cid-lcdefpme>A place kept for the next person who helps with this home, to be named here the way that person chooses.</span></span></li><li class="kept" data-astro-cid-lcdefpme><arrival-avatar name="Kept for a helper without a picture" size="48" style="--arr-avatar:48px" data-astro-cid-lcdefpme="true"></arrival-avatar><span class="arr-person" data-astro-cid-lcdefpme><span class="arr-person-name" data-astro-cid-lcdefpme>Kept for a helper without a picture</span><span class="arr-person-role" data-astro-cid-lcdefpme>Anyone who helps without a GitHub profile picture is shown with the van, until they add a picture of their own and choose to have it shown here.</span></span></li></ul></section></main><!-- Every way around, in groups (drawn by the kit from org.js: footer.groups). --><div class="page-foot"><arrival-footer current="porch"></arrival-footer></div><footer class="universal-footer"><div class="footer-inner"><span class="footer-brand" translate="no">Taylor&#39;d Wraps</span><a href="https://taylordwraps.github.io/"><i class="ph ph-van" aria-hidden="true"></i> The front door</a><a href="/changelog-astro-public/"><i class="ph ph-door-open" aria-hidden="true"></i> Porch</a><a href="/changelog-astro-public/changelog"><i class="ph ph-clock-counter-clockwise" aria-hidden="true"></i> Changelog</a><a href="/changelog-astro-public/library"><i class="ph ph-books" aria-hidden="true"></i> Library</a><a href="/changelog-astro-public/ledger"><i class="ph ph-scroll" aria-hidden="true"></i> Ledger</a><a href="/changelog-astro-public/map"><i class="ph ph-map-trifold" aria-hidden="true"></i> Map</a><span class="footer-note"><i class="ph ph-shield-check" aria-hidden="true"></i> No sign-in, no payments</span><a href="#welcome" data-arrival-open="guide"><i class="ph ph-signpost" aria-hidden="true"></i> Welcome<span class="long"> guide</span></a></div></footer></body></html>
