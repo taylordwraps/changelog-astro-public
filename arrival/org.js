@@ -1,15 +1,16 @@
-/* The arrival config of the Taylor'd Wraps AstroLog, read by arrival.js (kit v1.5.2). Served by this
+/* The arrival config of the Taylor'd Wraps AstroLog, read by arrival.js (kit v1.7.1). Served by this
    AstroLog itself (https://taylordwraps.github.io/changelog-astro-public/arrival/): the shop's front
    door on GitHub Pages has no /arrival/ folder to share.
 
    A gift, kept ready: Christopher W and the drasticstatic lab keep this home ready for the shop, and the
    shop decides what stays. Every fact and link here is one the organisation's own public pages already
    show (its profile, taylordwraps.github.io), and nothing is said in the shop's name.
-   Turned off on purpose: the first-visit welcome screen (nothing here is ready to welcome anyone in the
-   shop's name), "what's new" (it would keep the time of each visit in the browser), giving, the pledge
+   Turned off on purpose: "what's new" (it would keep the time of each visit in the browser), giving, the pledge
    and any wallet (no address is ever supplied by a helper), a donate page, a contact window (how anyone
    reaches the shop is the shop's to say, at taylordwraps.com), Gravatar, any analytics and the pointer
    trail. English only: no language list, so the kit never asks for a language pack.
+   The first-visit welcome is on (Christopher, Dec 14, 2026: every home he keeps gets the welcome on a first
+   visit, no different from anyone else). Its words say only what this record is, and nothing in the shop's name.
    Strings shown in the guide and the windows may hold simple HTML. */
 (function () {
   var ROOT = "https://taylordwraps.github.io";
@@ -79,8 +80,8 @@
     ],
     defaultMode: "device",
 
-    // No first-visit screen: nothing here is ready to welcome anyone in the shop's name.
-    splash: false,
+    // The first-visit welcome, "Choose how you arrive" (on since Dec 14, 2026): once for each visitor, once more
+    // after a change to how it is remembered, and again from Welcome at the foot of every page.
 
     // Reading mode: one tap for Light, nothing moving, more contrast and a comfortable line length.
     reading: { light: "light" },
@@ -208,6 +209,8 @@
 
     words: {
       enter: "Come in",
+      intro: "This is the record of what is done to the shop's home on GitHub. Pick a scheme, how much movement you'd like, and how much contrast. Change any of it later from the scheme and motion controls in the header, or from Welcome at the foot of every page.",
+      welcomeAgainNote: "The scheme, motion and contrast can be chosen again at any time: Welcome, at the foot of every page and in the cookie's card, opens this choice again.",
       light: "Scheme",
       drawer: "Scheme and motion",
       lightTitle: "Pick a scheme",
