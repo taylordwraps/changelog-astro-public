@@ -1,3 +1,6 @@
+> **Unofficial: set up by a friend, not by Taylor'd Wraps.** It is still finding its fit with what the shop is doing, and becomes the shop's only if the shop takes the keys. The shop's own site,
+> <https://taylordwraps.com>, is the real one. One word from the shop hands this home over or takes it down.
+
 <!-- readme-standard: 2026-11-02 -->
 <img src="assets/banner.svg" alt="AstroLog, Taylor'd Wraps: everything done to the shop's home, in plain words. Ten stars arrive one by one and join into a single constellation, in magenta on a dark berry ground." width="100%">
 
@@ -49,4 +52,4 @@ this `README.md`, open an [issue](../../issues) or a pull request against `main`
 a merge commit. Christopher W reads every issue. Not on GitHub? One message to Kenney, the shop's one point of contact,
 is enough.
 
-<sub><code>taylordwraps</code> on GitHub · [profile](https://github.com/taylordwraps) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); the Taylor'd Wraps name, logo and taglines are the shop's own. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Kept ready as a gift by Christopher W and the drasticstatic lab.</sub>
+<sub><code>taylordwraps</code> on GitHub · [profile](https://github.com/taylordwraps) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); the Taylor'd Wraps name, logo and taglines are the shop's own. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Unofficial, kept ready as a gift by Christopher W and the drasticstatic lab.</sub>
